@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gradial: a running plan, coached by the AI you already use</title>
-<meta name="description" content="Gradial builds a running plan from your fitness and goal time, sends each session to your Apple Watch, and reads your runs back. Studio brings AI coaching from the LLM you already use: Claude, ChatGPT or Gemini adapt the plan to your recent runs, and you approve every change. No account, no subscription, no server of ours.">
+<meta name="description" content="Gradial builds a running plan from your fitness and goal time, sends each session to your Apple Watch, and reads your runs back. Studio brings AI coaching from the LLM you already use: Claude, ChatGPT or Gemini adapt the plan to your recent runs, and you approve every change. Built-in plans for a race, for fitness without one, for pregnancy and for returning after birth. No account, no subscription, no server of ours.">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
@@ -35,6 +35,7 @@
       <span>GRADIAL</span>
     </a>
     <nav aria-label="Sections">
+      <a href="#plans">Plans</a>
       <a href="#watch">Watch</a>
       <a href="#studio">Studio</a>
       <a href="#devices">Devices</a>
@@ -81,6 +82,84 @@
     </div>
   </div>
 </div>
+
+<!-- ============ built-in plans ============ -->
+<section class="plans-sec" id="plans" aria-labelledby="plans-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="plans-h">A plan for where you are, race or not.</h2>
+      <p>Build a plan in the app in a minute, without an AI. Tell Gradial what it&rsquo;s for and
+        which days you run, and it lays out every week. Or write your own with Studio.</p>
+    </div>
+
+    <div class="plans">
+      <article class="plan">
+        <h3>A race</h3>
+        <p>5K, 10K, half or marathon, on a date, at a goal time. Pick how you like to train:
+          mostly easy miles, two quality sessions a week, or higher frequency. Paces start from
+          your fitness and build to goal pace, with a taper at the end.</p>
+<pre aria-hidden="true"><span class="k">week 9</span> <span class="t">peak</span>
+  tue intervals  6x800m <span class="zI">@I</span> jog 400m
+  thu tempo      3x2km <span class="zT">@T</span> jog 90s
+  sun long       <span class="zL">18km</span>, 4km <span class="zM">@M</span></pre>
+      </article>
+
+      <article class="plan">
+        <h3>No race</h3>
+        <p>Get fitter over a distance by a date, without a start line at the end. The same
+          structure and paces as a race plan, building towards a target time you never have to
+          race.</p>
+<pre aria-hidden="true"><span class="k">race</span> none
+<span class="k">week 6</span> <span class="t">build</span>
+  wed easy       <span class="zE">7km</span>, 6x20s <span class="zR">@stride</span>
+  sat long       <span class="zL">14km</span></pre>
+      </article>
+
+      <article class="plan">
+        <h3>Pregnancy</h3>
+        <p>Keep running through pregnancy if you were running before, easing off later on, or
+          brisk walking if you weren&rsquo;t. Runs are set by time and effort (you can talk but
+          not sing) with no pace targets, and any session can become a walk.</p>
+<pre aria-hidden="true"><span class="k">week 12</span>
+  tue easy       <span class="zE">30min</span>
+  thu walk       <span class="zE">30min</span>
+  sun long       walk 5min, 6x(<span class="zE">4min</span>, walk 1min)</pre>
+      </article>
+
+      <article class="plan">
+        <h3>After birth</h3>
+        <p>Walking and pelvic floor work for the first twelve weeks, then a readiness check,
+          then nine weeks of run/walk, from one minute of running to twenty-five. Three days a
+          week, by effort, with walks on the others.</p>
+<pre aria-hidden="true"><span class="k">week 14</span> <span class="t">build</span>
+  tue easy       walk 5min, 8x<span class="zE">1min</span> walk 90s, walk 5min
+  thu walk       <span class="zE">30min</span>
+  sat easy       walk 5min, 8x<span class="zE">1min</span> walk 90s, walk 5min</pre>
+      </article>
+    </div>
+
+    <div class="caveat">
+      <h3>How the pregnancy and postnatal plans are made</h3>
+      <p>They follow published guidance: ACOG Committee Opinion 804 (2020), the 2019 Canadian
+        guideline for physical activity throughout pregnancy, the WHO 2020 guidelines, the UK Chief
+        Medical Officers&rsquo; guidance for pregnancy and after childbirth, and the postnatal
+        return-to-running guidelines of Goom, Donnelly and Brockwell (2019), with the 2024 Delphi
+        consensus papers. The app lists each source with a link. Much of the postnatal advice is
+        expert consensus rather than trial evidence.</p>
+      <p><strong>They are general information, not medical advice.</strong> Gradial can&rsquo;t
+        assess your body, your pregnancy or your recovery. Check with your midwife, doctor or a
+        pelvic health physiotherapist before you start and whenever anything changes, and stop and
+        get help if something feels wrong. The app says what to look out for, and asks you to
+        confirm you&rsquo;ve read it before it builds the plan.</p>
+    </div>
+
+    <ul class="notes">
+      <li>Any plan can include walks and run/walk, for a first 5K or a comeback.</li>
+      <li>Your weeks, your days: three to six a week, with the long run where you want it.</li>
+      <li>Every plan goes to your Apple Watch and is scored as you run it.</li>
+    </ul>
+  </div>
+</section>
 
 <!-- ============ To the watch ============ -->
 <section class="towatch" id="watch" aria-labelledby="watch-h">
@@ -181,9 +260,9 @@
             <div class="seq-art"><div class="device"><img src="assets/screens/review.jpg" width="600" height="1304" loading="lazy"
               alt="Gradial's review: three sessions in week 5 changed, each shown as before and after, with Apply 3 changes and Discard."></div></div>
             <span class="seq-n"><b>3</b></span>
-            <h3>Paste the reply, then review</h3>
-            <p>Gradial lists every session the reply changes. Apply takes it; Discard leaves your plan
-              as it was.</p>
+            <h3>Share or paste the reply, then review</h3>
+            <p>Share the reply to Gradial from your AI app, or copy and paste it. Gradial lists every
+              session it changes. Apply takes it; Discard leaves your plan as it was.</p>
           </li>
         </ol>
       </figure>
@@ -238,6 +317,7 @@
 
     <ul class="notes">
       <li>Weeks before today are never touched, whatever the reply says.</li>
+      <li>&ldquo;About you&rdquo; goes with every prompt: an old injury, the days you can&rsquo;t run.</li>
       <li>The AI names the effort; Gradial sets the pace from your fitness.</li>
       <li>Five changes are free. Gradial Pro unlocks the rest.</li>
     </ul>
@@ -308,7 +388,7 @@
       <figure>
         <div class="device"><img src="assets/screens/plan.jpg" width="600" height="1304" loading="lazy"
              alt="The Plan tab: a half marathon goal of 1:35:00, week 4 of 6, sessions and distance against the plan, and the Apple Watch card."></div>
-        <figcaption><b>A plan that fits your race</b>Weeks, phases and taper worked out from your goal and where you start.</figcaption>
+        <figcaption><b>A plan that fits</b>Weeks, phases and taper worked out from your goal and where you start, or a plan with no race at all.</figcaption>
       </figure>
       <figure>
         <div class="device"><img src="assets/screens/studio.jpg" width="600" height="1304" loading="lazy"
@@ -412,6 +492,16 @@
 
       <details><summary>Do I need an account?</summary>
         <p>No. There&rsquo;s no account and no sign-in screen. Open the app and build a plan.</p></details>
+
+      <details><summary>Can I use it while pregnant, or after having a baby?</summary>
+        <p>Yes, with the pregnancy and postnatal plans, which follow published guidance and set runs
+          by effort rather than pace. They are not medical advice and can&rsquo;t know your
+          circumstances: check with your midwife, doctor or a pelvic health physiotherapist first.
+          In the app, &ldquo;How this plan is made&rdquo; lists every source with a link.</p></details>
+
+      <details><summary>Can I plan walks, or run/walk?</summary>
+        <p>Yes. Walks and run/walk intervals work in any plan, built in the app or written with
+          Studio, and go to your Apple Watch with the rest.</p></details>
 
       <details><summary>Does it work without an Apple Watch?</summary>
         <p>Yes, minus the wrist. You get the plan, the sessions and the scoring, using whatever you
