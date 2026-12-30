@@ -14,18 +14,18 @@
 <meta property="og:url" content="https://gradial.enalmar.uk/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Gradial: a running plan, coached by the AI you already use">
-<meta property="og:description" content="A plan built from your fitness, run on your Apple Watch, and coached by the AI you already use. No account, no subscription, no server of ours.">
+<meta property="og:description" content="A plan built from your fitness, on your Apple Watch, coached by the AI you already use. No account and no subscription.">
 <meta property="og:image" content="https://gradial.enalmar.uk/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0C0E1D">
+<meta name="theme-color" content="#1C1920">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "SoftwareApplication",
  "name": "Gradial",
  "applicationCategory": "HealthApplication",
- "operatingSystem": "iOS 26.0 or later; macOS 26.0 or later",
+ "operatingSystem": "iOS 26.0 or later",
  "description": "A running plan built from your fitness and goal time, coached by the AI you already use, with every session sent to your Apple Watch. No account.",
  "url": "https://gradial.enalmar.uk/",
  "image": "https://gradial.enalmar.uk/assets/og.png",
@@ -45,520 +45,212 @@
 </head>
 <body>
 
-<!-- shared paint for the wires between diagram nodes -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <linearGradient id="wireSun" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="92" y2="0">
-      <stop offset="0" stop-color="#FFB07A"/><stop offset=".55" stop-color="#FF6B6A"/><stop offset="1" stop-color="#FF7393"/>
-    </linearGradient>
-  </defs>
-</svg>
-
-<header class="bar" id="top">
+<header class="bar field tempo" id="top">
   <div class="wrap">
-    <a class="brand" href="./" aria-label="Gradial home">
-      <img src="assets/icon-1024.png" alt="" width="32" height="32">
-      <span>GRADIAL</span>
-    </a>
+    <a class="brand" href="./" aria-label="Gradial home"><img src="assets/icon-1024.png" alt="" width="34" height="34"><span>Gradial</span></a>
     <nav aria-label="Sections">
-      <a href="#plans">Plans</a>
       <a href="#watch">Watch</a>
-      <a href="#studio">Studio</a>
-      <a href="#devices">Devices</a>
-      <a href="#pro">Pro</a>
+      <a href="#ai">AI</a>
+      <a href="#plans">Plans</a>
+      <a href="#pro">Price</a>
       <a href="#faq">Questions</a>
       <a href="support/">Support</a>
     </nav>
-    <a class="btn btn-ghost btn-sm" href="https://apps.apple.com/app/id6799416229">Get the app</a>
+    <a class="btn btn-sm" href="https://apps.apple.com/app/id6799416229">Get the app</a>
   </div>
 </header>
 
 <main>
 
-<!-- ============ hero ============ -->
-<div class="hero">
-  <div class="wrap hero-grid">
+<div class="hero field tempo">
+  <div class="wrap">
     <div class="hero-copy">
       <h1>A running plan, coached by any AI.</h1>
-      <p class="lede">Gradial builds your plan from your fitness and goal time, sends every session
-        to your Apple Watch, and reads your runs back. Then <strong>Claude, ChatGPT or any AI
-        coaches you</strong> from your plan and recent runs, and you approve every change.</p>
+      <p class="intro">Gradial builds your plan from your fitness and goal, puts every session on your Apple Watch and scores each run. Claude, ChatGPT or Gemini can coach you from it.</p>
       <div class="cta">
-        <a class="btn btn-sun" href="https://apps.apple.com/app/id6799416229">Download on the App Store</a>
-        <a class="btn btn-ghost" href="#studio">See how Studio works</a>
+        <a class="btn" href="https://apps.apple.com/app/id6799416229">Download on the App Store</a>
       </div>
-      <p class="small">Free on iPhone, iPad and Mac with iOS 26 or macOS 26. No account.</p>
+      <p class="small">Free on iPhone with iOS 26. No account.</p>
     </div>
-
-    <div class="stage" aria-hidden="true">
-      <div class="sun"></div>
-      <div class="device phone"><img src="assets/screens/today.jpg" width="600" height="1304" alt=""></div>
-      <div class="code float-code">
-        <div class="code-head"><i></i><i></i><i></i><b>plan.txt</b></div>
-<pre><span class="k">gradial plan 1</span>
-<span class="k">plan</span> <span class="s">"Half Marathon 1:35:00"</span>
-<span class="k">race</span> half 2026-12-13 goal <span class="zG">1:35:00</span>
-
-<span class="k">week 6</span> <span class="t">build</span>
-  tue intervals  6x800m <span class="zI">@I</span> jog 400m
-  wed easy       <span class="zE">8km</span>
-  thu tempo      3x2km <span class="zT">@T</span> jog 90s
-  sun long       <span class="zL">16km</span>, 3km <span class="zM">@M</span></pre>
-      </div>
-    </div>
+    <div class="phone"><img src="assets/screens/today.jpg" width="600" height="1304" alt="Today: a tempo of two by 1600 metres, 8 km in 41 minutes, filling the screen in yellow."></div>
   </div>
 </div>
 
-<!-- ============ built-in plans ============ -->
-<section class="plans-sec" id="plans" aria-labelledby="plans-h">
+<section aria-labelledby="week-h">
   <div class="wrap">
-    <div class="sec-head">
-      <h2 id="plans-h">A plan for where you are, race or not.</h2>
-      <p>Build a plan in the app in a minute, without an AI. Tell Gradial what it&rsquo;s for and
-        which days you run, and it lays out every week. Or write your own with Studio.</p>
-    </div>
-
-    <div class="plans">
-      <article class="plan">
-        <h3>A race</h3>
-        <p>5K, 10K, half or marathon, on a date, at a goal time. Pick how you like to train:
-          mostly easy miles, two quality sessions a week, or higher frequency. Paces start from
-          your fitness and build to goal pace, with a taper at the end.</p>
-<pre aria-hidden="true"><span class="k">week 9</span> <span class="t">peak</span>
-  tue intervals  6x800m <span class="zI">@I</span> jog 400m
-  thu tempo      3x2km <span class="zT">@T</span> jog 90s
-  sun long       <span class="zL">18km</span>, 4km <span class="zM">@M</span></pre>
-      </article>
-
-      <article class="plan">
-        <h3>No race</h3>
-        <p>Get fitter over a distance by a date, without a start line at the end. The same
-          structure and paces as a race plan, building towards a target time you never have to
-          race.</p>
-<pre aria-hidden="true"><span class="k">race</span> none
-<span class="k">week 6</span> <span class="t">build</span>
-  wed easy       <span class="zE">7km</span>, 6x20s <span class="zR">@stride</span>
-  sat long       <span class="zL">14km</span></pre>
-      </article>
-
-      <article class="plan">
-        <h3>Pregnancy</h3>
-        <p>Keep running through pregnancy if you were running before, easing off later on, or
-          brisk walking if you weren&rsquo;t. Runs are set by time and effort (you can talk but
-          not sing) with no pace targets, and any session can become a walk.</p>
-<pre aria-hidden="true"><span class="k">week 12</span>
-  tue easy       <span class="zE">30min</span>
-  thu walk       <span class="zE">30min</span>
-  sun long       walk 5min, 6x(<span class="zE">4min</span>, walk 1min)</pre>
-      </article>
-
-      <article class="plan">
-        <h3>After birth</h3>
-        <p>Walking and pelvic floor work for the first twelve weeks, then a readiness check,
-          then nine weeks of run/walk, from one minute of running to twenty-five. Three days a
-          week, by effort, with walks on the others.</p>
-<pre aria-hidden="true"><span class="k">week 14</span> <span class="t">build</span>
-  tue easy       walk 5min, 8x<span class="zE">1min</span> walk 90s, walk 5min
-  thu walk       <span class="zE">30min</span>
-  sat easy       walk 5min, 8x<span class="zE">1min</span> walk 90s, walk 5min</pre>
-      </article>
-    </div>
-
-    <div class="caveat">
-      <h3>How the pregnancy and postnatal plans are made</h3>
-      <p>They follow published guidance: ACOG Committee Opinion 804 (2020), the 2019 Canadian
-        guideline for physical activity throughout pregnancy, the WHO 2020 guidelines, the UK Chief
-        Medical Officers&rsquo; guidance for pregnancy and after childbirth, and the postnatal
-        return-to-running guidelines of Goom, Donnelly and Brockwell (2019), with the 2024 Delphi
-        consensus papers. The app lists each source with a link. Much of the postnatal advice is
-        expert consensus rather than trial evidence.</p>
-      <p><strong>They are general information, not medical advice.</strong> Gradial can&rsquo;t
-        assess your body, your pregnancy or your recovery. Check with your midwife, doctor or a
-        pelvic health physiotherapist before you start and whenever anything changes, and stop and
-        get help if something feels wrong. The app says what to look out for, and asks you to
-        confirm you&rsquo;ve read it before it builds the plan.</p>
-    </div>
-
-    <ul class="notes">
-      <li>Any plan can include walks and run/walk, for a first 5K or a comeback.</li>
-      <li>Your weeks, your days: three to six a week, with the long run where you want it.</li>
-      <li>Every plan goes to your Apple Watch and is scored as you run it.</li>
-    </ul>
+    <h2 id="week-h">Every effort has a colour.</h2>
+    <p class="intro">Open the app and today&rsquo;s run fills the screen. Pick a day to see its session.</p>
   </div>
 </section>
-
-<!-- ============ To the watch ============ -->
-<section class="towatch" id="watch" aria-labelledby="watch-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="watch-h">Every session, straight to your Apple&nbsp;Watch.</h2>
-      <p>Gradial writes each session of your plan into Apple&rsquo;s own Workout app: the warm-up,
-        every rep at its pace, the recoveries and the cool-down. On the day you start it on your
-        watch like any other run. There&rsquo;s no Gradial app to open on your wrist.</p>
-    </div>
-
-    <figure class="seq" aria-label="How a session gets from Gradial to your wrist">
-      <ol class="seq-steps">
-        <li>
-          <div class="seq-art"><div class="device"><img src="assets/screens/plan.jpg" width="600" height="1304" loading="lazy"
-            alt="Gradial's Plan tab: a half marathon in week 4 of 6, and the Apple Watch card with eleven sessions ready to send."></div></div>
-          <span class="seq-n"><b>1</b></span>
-          <h3>Send the plan to your watch</h3>
-          <p>Gradial builds each session from your plan and paces every rep from your own fitness.
-            One tap sends the coming weeks; when the plan changes, one tap updates them.</p>
-        </li>
-        <li>
-          <div class="seq-art"><div class="device"><img src="assets/screens/workout-schedule.jpg" width="600" height="1304" loading="lazy"
-            alt="Apple's Workout app on iPhone, listing the sessions Gradial scheduled: today 3 by 1200 metres at 3:35 per kilometre, then an easy run with strides, a tempo and a long run."></div></div>
-          <span class="seq-n"><b>2</b></span>
-          <h3>They land in Apple&rsquo;s Workout app</h3>
-          <p>Each one waits on its day in the Workout app, step by step, marked as managed by
-            Gradial. This is a real screen, not a drawing.</p>
-        </li>
-        <li>
-          <div class="seq-art">
-            <div class="bigwatch" role="img" aria-label="Illustration: Apple Watch running the session in the Workout app, rep 2 of 3, current pace 3:31 per kilometre against a target of 3:27 to 3:43.">
-              <div class="bw-case"><div class="bw-screen">
-                <div class="bw-top"><span class="bw-run"></span><span>3 &times; 1200m</span><time>9:41</time></div>
-                <div class="bw-step">Hard &mdash; 5K effort <b>2 of 3</b></div>
-                <div class="bw-time">21:47.18</div>
-                <div class="bw-pace"><strong>3&prime;31&Prime;</strong><small>/KM</small></div>
-                <div class="bw-band"><i style="--at:27%"></i></div>
-                <div class="bw-target">3&prime;27&Prime;&ndash;3&prime;43&Prime; /KM</div>
-                <div class="bw-row"><span><strong>0.64</strong><small>KM LEFT</small></span><span class="hr"><strong>168</strong><small>BPM</small></span></div>
-              </div></div>
-              <span class="bw-crown"></span><span class="bw-side"></span>
-            </div>
-          </div>
-          <span class="seq-n"><b>3</b></span>
-          <h3>Run it from your wrist</h3>
-          <p>Start it like any outdoor run. The watch counts the reps and tells you when you drift
-            out of the pace band.</p>
-        </li>
-      </ol>
-      <figcaption class="seq-after">Afterwards the run comes back through Apple Health, and Gradial
-        scores it against what the session asked for.</figcaption>
-    </figure>
-  </div>
+<section class="week" aria-label="A week of training">
+  <input type="radio" name="day" id="d1" checked aria-label="Tue, Intervals">
+  <input type="radio" name="day" id="d2" aria-label="Wed, Easy">
+  <input type="radio" name="day" id="d3" aria-label="Thu, Tempo">
+  <input type="radio" name="day" id="d4" aria-label="Sat, Race pace">
+  <input type="radio" name="day" id="d5" aria-label="Sun, Long">
+  <div class="days"><label for="d1" class="reps"><b>Tue</b><span>Intervals</span></label><label for="d2" class="easy"><b>Wed</b><span>Easy</span></label><label for="d3" class="tempo"><b>Thu</b><span>Tempo</span></label><label for="d4" class="pace"><b>Sat</b><span>Race pace</span></label><label for="d5" class="long"><b>Sun</b><span>Long</span></label></div>
+  <div class="run r1 reps"><div class="wrap">
+    <div><div class="press big">6 &times; 800 m</div><p>Short and hard, at about your 5K effort.</p></div>
+    <ul class="steps"><li>Warm up<b>2 km</b></li><li>6 &times; 800 m<b>3:42 to 3:50 /km</b></li><li>Jog between<b>400 m</b></li><li>Cool down<b>2 km</b></li></ul>
+  </div></div>
+  <div class="run r2 easy"><div class="wrap">
+    <div><div class="press big">8 km</div><p>Slow enough to talk.</p></div>
+    <ul class="steps"><li>Easy<b>5:05 to 5:35 /km</b></li><li>Strides<b>6 &times; 20 s</b></li></ul>
+  </div></div>
+  <div class="run r3 tempo"><div class="wrap">
+    <div><div class="press big">3 &times; 2 km</div><p>Comfortably hard. Even pace from first to last.</p></div>
+    <ul class="steps"><li>Warm up<b>2 km</b></li><li>3 &times; 2 km<b>4:02 to 4:10 /km</b></li><li>Jog between<b>90 s</b></li><li>Cool down<b>2 km</b></li></ul>
+  </div></div>
+  <div class="run r4 pace"><div class="wrap">
+    <div><div class="press big">6 km</div><p>The pace you want on the day.</p></div>
+    <ul class="steps"><li>Warm up<b>2 km</b></li><li>6 km<b>4:27 to 4:33 /km</b></li><li>Cool down<b>1 km</b></li></ul>
+  </div></div>
+  <div class="run r5 long"><div class="wrap">
+    <div><div class="press big">18 km</div><p>Time on your feet, with a quicker finish.</p></div>
+    <ul class="steps"><li>Easy<b>14 km</b></li><li>Finish<b>4 km at 4:40 /km</b></li></ul>
+  </div></div>
 </section>
 
-<!-- ============ Studio ============ -->
-<section class="studio" id="studio" aria-labelledby="studio-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="studio-h">AI coaching, with the AI you already use.</h2>
-      <p>Studio gives Claude, ChatGPT or Gemini your plan, your fitness and your last four weeks of
-        runs, so it can ease a week when a calf is tight, rebuild around a holiday, or adapt the plan
-        to how training is going. The AI suggests the change, Gradial&rsquo;s own engine sets the
-        paces, and nothing moves until you approve it. Gradial makes no AI calls of its own.</p>
-    </div>
-
-    <div class="seq-group">
-      <h3 class="seq-title" id="flow-phone">On your iPhone <small>with copy and paste</small></h3>
-      <figure class="seq" aria-labelledby="flow-phone">
-        <ol class="seq-steps">
-          <li>
-            <div class="seq-art"><div class="device"><img src="assets/screens/studio-copy.jpg" width="600" height="1304" loading="lazy"
-              alt="Gradial's Studio tab: a box for what should change, and the Copy prompt and Paste buttons."></div></div>
-            <span class="seq-n"><b>1</b></span>
-            <h3>Copy the prompt</h3>
-            <p>Say what you want in plain words, or leave it blank. Studio copies your plan, your
-              recent runs and the rules of the plan language.</p>
-          </li>
-          <li>
-            <div class="seq-art">
-              <div class="thread" aria-hidden="true">
-                <p class="me">Move my long runs to Saturday and add strides after easy runs.</p>
-                <div class="it">Here&rsquo;s week 7 with the long run on Saturday.
-<pre><span class="t">```gradial</span>
-<span class="k">week 7</span> <span class="t">build</span>
-  wed easy  <span class="zE">8km</span>, 6x20s <span class="zR">@stride</span>
-  sat long  <span class="zL">17km</span>, 3km <span class="zM">@M</span>
-<span class="t">```</span></pre></div>
-              </div>
-            </div>
-            <span class="seq-n"><b>2</b></span>
-            <h3>Ask in your AI app</h3>
-            <p>Paste it into ChatGPT, Claude or Gemini on the same phone. It replies with the plan,
-              rewritten in Gradial&rsquo;s plan language.</p>
-          </li>
-          <li>
-            <div class="seq-art"><div class="device"><img src="assets/screens/review.jpg" width="600" height="1304" loading="lazy"
-              alt="Gradial's review: three sessions in week 5 changed, each shown as before and after, with Apply 3 changes and Discard."></div></div>
-            <span class="seq-n"><b>3</b></span>
-            <h3>Share or paste the reply, then review</h3>
-            <p>Share the reply to Gradial from your AI app, or copy and paste it. Gradial lists every
-              session it changes. Apply takes it; Discard leaves your plan as it was.</p>
-          </li>
-        </ol>
-      </figure>
-    </div>
-
-    <div class="seq-group">
-      <h3 class="seq-title" id="flow-mac">On your Mac <small>through iCloud Drive</small></h3>
-      <figure class="seq" aria-labelledby="flow-mac">
-        <ol class="seq-steps">
-          <li>
-            <div class="seq-art">
-              <div class="finder" aria-hidden="true">
-                <div class="finder-bar"><i></i><i></i><i></i><span>iCloud Drive &rsaquo; Gradial</span></div>
-                <ul>
-                  <li><span>plan.txt</span><em>Your plan</em></li>
-                  <li><span>new-plan.txt</span><em>A plan to add</em></li>
-                  <li><span>runs.csv</span><em>Every run, matched</em></li>
-                  <li><span>weeks.csv</span><em>Planned against run</em></li>
-                  <li><span>README.md</span><em>The plan language</em></li>
-                </ul>
-              </div>
-            </div>
-            <span class="seq-n"><b>1</b></span>
-            <h3>Gradial keeps a folder</h3>
-            <p>Your plan, your runs and a guide to the plan language, as plain files in your own
-              iCloud Drive.</p>
-          </li>
-          <li>
-            <div class="seq-art">
-              <div class="code plain" aria-hidden="true">
-                <div class="code-head"><b>plan.txt</b></div>
-<pre><span class="k">week 7</span> <span class="t">build</span>
-<span class="del">  wed easy  8km</span><span class="add">  wed easy  8km, 6x20s @stride</span><span class="del">  sun long  17km, 3km @M</span><span class="add">  sat long  17km, 3km @M</span></pre>
-              </div>
-            </div>
-            <span class="seq-n"><b>2</b></span>
-            <h3>Your AI edits it</h3>
-            <p>Point any assistant that can open a folder at it and ask. The README teaches it the
-              plan language, so there&rsquo;s nothing to set up.</p>
-          </li>
-          <li>
-            <div class="seq-art"><div class="device"><img src="assets/screens/studio-mac.jpg" width="600" height="1304" loading="lazy"
-              alt="Gradial's Studio tab on iPhone: Changed on your Mac, plan.txt, 3 sessions changed, with Review and Discard."></div></div>
-            <span class="seq-n"><b>3</b></span>
-            <h3>Review it on your iPhone</h3>
-            <p>The change waits in Studio as &ldquo;Changed on your Mac&rdquo;. Nothing moves until you
-              apply it.</p>
-          </li>
-        </ol>
-      </figure>
-    </div>
-
-    <ul class="notes">
-      <li>Weeks before today are never touched, whatever the reply says.</li>
-      <li>&ldquo;About you&rdquo; goes with every prompt: an old injury, the days you can&rsquo;t run.</li>
-      <li>The AI names the effort; Gradial sets the pace from your fitness.</li>
-      <li>Five changes are free. Gradial Pro unlocks the rest.</li>
-    </ul>
-  </div>
-</section>
-
-<!-- ============ devices and sync ============ -->
-<section class="devices" id="devices" aria-labelledby="dev-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="dev-h">One plan, on every screen you own.</h2>
-      <p>Plan the block on your Mac, check the week on your iPad, open the session on your iPhone
-        or unfold it on an iPhone Duo. Gradial Pro keeps them in step through your own iCloud.</p>
-    </div>
-
-    <div class="lineup">
-      <figure class="ln-mac">
-        <div class="lid"><img src="assets/devices/mac.jpg" width="1240" height="820" loading="lazy"
-          alt="Gradial on a Mac: the Runs list, a map of an 8.3 km tempo run around Oxford, and its distance, time and pace."></div>
-        <div class="deck" aria-hidden="true"></div>
-        <figcaption>Mac</figcaption>
-      </figure>
-      <figure class="ln-ipad">
-        <div class="frame"><img src="assets/devices/ipad.jpg" width="700" height="933" loading="lazy"
-          alt="Gradial on an iPad: today's easy 5.9 km run, the week around it and the execution scores."></div>
-        <figcaption>iPad</figcaption>
-      </figure>
-      <figure class="ln-duo">
-        <div class="frame"><img src="assets/devices/duo.jpg" width="1000" height="703" loading="lazy"
-          alt="Gradial unfolded on an iPhone Duo: the run list beside the route map and the run's numbers."></div>
-        <figcaption>iPhone Duo, unfolded</figcaption>
-      </figure>
-      <figure class="ln-iphone">
-        <div class="device"><img src="assets/devices/iphone.jpg" width="500" height="1086" loading="lazy"
-          alt="Gradial on an iPhone: the half marathon plan, week 4 of 6."></div>
-        <figcaption>iPhone</figcaption>
-      </figure>
-    </div>
-
-    <div class="sync">
-      <div><h3>Change it anywhere</h3><p>Edit a session, move a week or apply a Studio change on any of
-        them, and the rest follow.</p></div>
-      <div><h3>Runs come from your iPhone</h3><p>Your iPhone reads each run from Apple Health and
-        shares it, scored, with your iPad and Mac.</p></div>
-      <div><h3>Your iCloud, not ours</h3><p>Sync uses your private iCloud database. Gradial has no
-        server, so nothing passes through us.</p></div>
-    </div>
-    <p class="small">Sync is part of Gradial Pro: one purchase, shared with your family.</p>
-  </div>
-</section>
-
-<!-- ============ the app on its own ============ -->
-<section class="screens" id="app" aria-labelledby="app-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="app-h">The plan, the watch, and every run read back.</h2>
-      <p>Without an AI, Gradial is still the whole thing. Paces come from Jack Daniels&rsquo; VDOT
-        method and tighten week by week towards goal pace. Each session lands on your wrist with
-        its steps and targets, and each run comes back scored against what it asked for.</p>
-    </div>
-
-    <div class="gallery" tabindex="0" aria-label="Screens from the app">
-      <figure>
-        <div class="device"><img src="assets/screens/today.jpg" width="600" height="1304" loading="lazy"
-             alt="Today: an easy 5.9 km run with its pace band, the rest of week 4 below it, and execution scores for the runs so far."></div>
-        <figcaption><b>Today</b>The session in front of you, with its pace band, and how the week is going.</figcaption>
-      </figure>
-      <figure>
-        <div class="device"><img src="assets/screens/plan.jpg" width="600" height="1304" loading="lazy"
-             alt="The Plan tab: a half marathon goal of 1:35:00, week 4 of 6, sessions and distance against the plan, and the Apple Watch card."></div>
-        <figcaption><b>A plan that fits</b>Weeks, phases and taper worked out from your goal and where you start, or a plan with no race at all.</figcaption>
-      </figure>
-      <figure>
-        <div class="device"><img src="assets/screens/studio.jpg" width="600" height="1304" loading="lazy"
-             alt="The Studio tab: a change made on the Mac waiting for review, and the Copy prompt and Paste buttons for changing the plan from the phone."></div>
-        <figcaption><b>Studio</b>A change made on your Mac, waiting for you. Or ask from the phone.</figcaption>
-      </figure>
-      <figure>
-        <div class="device"><img src="assets/screens/rundetail.jpg" width="600" height="1304" loading="lazy"
-             alt="A tempo run against the plan: two by 1600 metres, distance, time and pace planned against run, and each rep marked on or off target."></div>
-        <figcaption><b>Every rep against target</b>Planned against run, phase by phase, with each rep on or off target.</figcaption>
-      </figure>
-      <figure>
-        <div class="device"><img src="assets/screens/calendar.jpg" width="600" height="1304" loading="lazy"
-             alt="A month of training as a calendar, each day coloured by session type with its distance, and a tick on the days that were run."></div>
-        <figcaption><b>The season, laid out</b>Every session on its day. Move one, drop one, or reshuffle a missed week.</figcaption>
-      </figure>
-      <figure>
-        <div class="device"><img src="assets/screens/runs.jpg" width="600" height="1304" loading="lazy"
-             alt="The Runs tab: every run in November, with distance, pace, time, heart rate and a small route."></div>
-        <figcaption><b>Every run you&rsquo;ve recorded</b>Mapped, with splits, heart rate, best times and VO&#8322;max.</figcaption>
-      </figure>
-    </div>
-
-  </div>
-</section>
-
-<!-- ============ Pro ============ -->
-<section id="pro" aria-labelledby="pro-h">
-  <div class="wrap pro-grid">
-    <div class="sec-head">
-      <h2 id="pro-h">Free to use. Pro, bought once.</h2>
-      <p>Building plans, the watch, scoring every run, the calendar and your history are free on
-        every device, for good. Gradial Pro adds the two things that need more than one device or
-        more than a few goes: Sync, and unlimited Studio.</p>
-      <p>Try Studio first. Your first five changes are free, so you&rsquo;ll know whether it suits you
-        before you pay anything.</p>
-    </div>
-    <div class="price">
-      <h3>Gradial Pro</h3>
-      <div class="amount"><strong>&pound;7.99</strong><span>or $7.99, once</span></div>
-      <ul class="checks">
-        <li>Unlimited Studio changes, on your phone or your Mac</li>
-        <li>Plans and runs synced across iPhone, iPad and Mac</li>
-        <li>Shared with your family through Family Sharing</li>
-        <li>No subscription and nothing to renew</li>
+<section id="watch" aria-labelledby="watch-h">
+  <div class="wrap split">
+    <div>
+      <h2 id="watch-h">Your watch keeps up.</h2>
+      <p class="intro">Every session waits in Apple&rsquo;s Workout app, ready to start like any other run.</p>
+      <ul class="rows">
+        <li><h3>It updates itself</h3><p>Move a run or change the plan and your watch follows.</p></li>
+        <li><h3>Every rep is there</h3><p>Warm-up, reps, recoveries and cool-down, each with its pace.</p></li>
+        <li><h3>Nothing extra to open</h3><p>There is no Gradial app on your wrist.</p></li>
       </ul>
-      <p class="small">Bought in the app. Prices vary by region.</p>
     </div>
+    <div class="watch" role="img" aria-label="Illustration: Apple Watch running a session in the Workout app, rep 2 of 6, at 3:46 per kilometre against a target of 3:42 to 3:50."><div><div class="face">
+      <div><span class="g">6 &times; 800 m</span><span>9:41</span></div>
+      <div><span>Hard</span><span>2 of 6</span></div>
+      <div class="t">21:47.18</div>
+      <div class="p">3&prime;46&Prime;<small>/KM</small></div>
+      <div class="g">3&prime;42&Prime; to 3&prime;50&Prime;</div>
+      <div><span>0.44 <small>KM LEFT</small></span><span>168 <small>BPM</small></span></div>
+    </div></div></div>
   </div>
 </section>
 
-<!-- ============ position ============ -->
-<section class="tight" aria-labelledby="pos-h">
-  <div class="wrap position">
-    <div class="sec-head">
-      <h2 id="pos-h">No account. No subscription. No server of ours.</h2>
+<section class="field tempo" id="score" aria-labelledby="score-h">
+  <div class="wrap split flip">
+    <div>
+      <h2 id="score-h">See how it really went.</h2>
+      <p class="intro">Each run comes back from Apple Health with a score for the distance and pace you ran against what the session asked for.</p>
+      <ul class="rows">
+        <li><h3>Rep by rep</h3><p>Which ones were on target, and which were not.</p></li>
+        <li><h3>Splits, heart rate and form</h3><p>For every run Apple Health has.</p></li>
+        <li><h3>Race predictions</h3><p>Worked out from your measured fitness, and labelled when the evidence is thin.</p></li>
+      </ul>
     </div>
-    <div class="body">
-      <p>Other training apps keep your running on their servers, so they need an account and a
-        monthly fee. Gradial has no servers. Your runs are read from Apple Health on the iPhone
-        that already holds them, the plan lives in the app, and Sync uses your own iCloud.</p>
-      <p>Studio keeps to the same rule. Your plan reaches an AI only when you paste it in or give
-        that AI your Gradial folder, and that AI&rsquo;s own terms apply to what you share with it.</p>
-      <div class="facts">
-        <div class="fact"><b>No sign-in</b><span>No account exists, so there&rsquo;s none to make.</span></div>
-        <div class="fact"><b>No telemetry</b><span>No analytics, crash reporting or ad identifier.</span></div>
-        <div class="fact"><b>No AI calls</b><span>Gradial never sends your data to an AI itself.</span></div>
-      </div>
-    </div>
+    <div class="phone"><img src="assets/screens/run.jpg" width="600" height="1304" loading="lazy" alt="A finished run: four by 800 metres, scored 97, with its distance, time, pace, heart rate and map."></div>
   </div>
 </section>
 
-<!-- ============ FAQ ============ -->
-<section class="tight" id="faq" aria-labelledby="faq-h">
+<span id="studio"></span>
+<section class="field long" id="ai" aria-labelledby="ai-h">
   <div class="wrap">
-    <div class="sec-head"><h2 id="faq-h">Before you download it.</h2></div>
+    <h2 id="ai-h">Bring your own coach.</h2>
+    <p class="intro">Gradial knows your training. Your AI knows how to talk about it. The AI tab puts them together, and nothing changes until you say so.</p>
+    <ol class="three">
+      <li><div class="art"><div class="phone"><img src="assets/screens/ai.jpg" width="600" height="1304" loading="lazy" alt="The AI tab asking What did Tuesday show, about a session scored 97."></div></div>
+        <h3>1. Start with a good question</h3><p>Gradial suggests questions from your own week, or you ask your own.</p></li>
+      <li><div class="art"><div class="chat" aria-hidden="true"><p class="me">My calf is tight. Ease off next week?</p><p>Yes. I&rsquo;d swap the intervals for an easy run and cut the long run to 14 km. Here is the week, ready for Gradial.</p><p class="me">Keep the long run on Sunday.</p><p>Done. Sunday it is.</p></div></div>
+        <h3>2. Ask the AI you already use</h3><p>Share it to Claude, ChatGPT or Gemini with your plan and recent runs attached.</p></li>
+      <li><div class="art"><div class="phone"><img src="assets/screens/review.jpg" width="600" height="1304" loading="lazy" alt="Two changes to review, each run shown as it is now and as it would be."></div></div>
+        <h3>3. Check, then apply</h3><p>Share the reply back. Gradial shows every change and sets the paces.</p></li>
+    </ol>
+    <ul class="rows">
+      <li><h3>Small changes stay on your iPhone</h3><p>Move, shorten or skip a run in your own words. Nothing is sent.</p></li>
+      <li><h3>It works from your computer too</h3><p>Give your AI the Gradial folder in iCloud Drive. Its changes wait in the app for you to review.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="plans" aria-labelledby="plans-h">
+  <div class="wrap">
+    <h2 id="plans-h">A plan for where you are.</h2>
+    <p class="intro">Built in the app in a minute. No AI needed.</p>
+    <ul class="plans">
+      <li class="reps"><h3>A race</h3><p>5K, 10K, half or marathon, by date and goal time. Paces start from your fitness and build to goal pace, with a taper at the end.</p></li>
+      <li class="tempo"><h3>No race</h3><p>Get fitter over a distance by a date you choose, with the same structure and no start line.</p></li>
+      <li class="pace"><h3>Pregnancy</h3><p>Keep running if you were running before, easing off later on, or walk briskly if you weren&rsquo;t. Set by time and effort, with no pace targets. Any session can become a walk.</p></li>
+      <li class="easy"><h3>After birth</h3><p>Walking and pelvic floor work for the first twelve weeks, then a readiness check, then nine weeks of run/walk, from one minute of running to twenty-five.</p></li>
+    </ul>
+    <div class="care">
+      <h3>How the pregnancy and postnatal plans are made</h3>
+      <p>They follow published guidance: ACOG Committee Opinion 804 (2020), the 2019 Canadian guideline for physical activity throughout pregnancy, the WHO 2020 guidelines, the UK Chief Medical Officers&rsquo; guidance for pregnancy and after childbirth, and the postnatal return-to-running guidelines of Goom, Donnelly and Brockwell (2019), with the 2024 Delphi consensus papers. The app lists each source with a link. Much of the postnatal advice is expert consensus rather than trial evidence.</p>
+      <p><strong>They are general information, not medical advice.</strong> Gradial can&rsquo;t assess your body, your pregnancy or your recovery. Check with your midwife, doctor or a pelvic health physiotherapist before you start and whenever anything changes, and stop and get help if something feels wrong. The app says what to look out for, and asks you to confirm you&rsquo;ve read it before it builds the plan.</p>
+    </div>
+    <div class="shots" id="app">
+      <figure><div class="phone"><img src="assets/screens/plan.jpg" width="600" height="1304" loading="lazy" alt="A half marathon plan: six weeks of runs drawn as coloured blocks."></div><figcaption><b>Plan</b>Every week to race day.</figcaption></figure>
+      <figure><div class="phone"><img src="assets/screens/calendar.jpg" width="600" height="1304" loading="lazy" alt="December as a calendar, each run in its colour."></div><figcaption><b>Calendar</b>Hold a run and drag it to another day.</figcaption></figure>
+      <figure><div class="phone"><img src="assets/screens/runs.jpg" width="600" height="1304" loading="lazy" alt="A finished run: four by 800 metres, scored 97, with its distance, time, pace, heart rate and map.S"></div><figcaption><b>Runs</b>Your whole history from Apple Health.</figcaption></figure>
+      <figure><div class="phone"><img src="assets/screens/you.jpg" width="600" height="1304" loading="lazy" alt="A half marathon prediction of 1:39:19 against a goal of 1:35:00, and three months of running."></div><figcaption><b>You</b>Fitness, training load and best times.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="field easy" id="pro" aria-labelledby="pro-h">
+  <div class="wrap split">
+    <div>
+      <h2 id="pro-h">Free to train with.</h2>
+      <p class="intro">Plans, watch sessions, scores and your history are free, and so are your first five AI changes.</p>
+      <ul class="rows">
+        <li><h3>Gradial Pro adds unlimited AI changes</h3></li>
+        <li><h3>And sync between your devices, through your own iCloud</h3></li>
+        <li><h3>Bought once and shared with your family</h3></li>
+      </ul>
+    </div>
+    <div><div class="press price">&pound;7.99</div><p class="intro">Or $7.99. Once, not every month. Prices vary by region.</p></div>
+  </div>
+</section>
+
+<section id="privacy" aria-labelledby="pos-h">
+  <div class="wrap">
+    <h2 id="pos-h">Your runs stay yours.</h2>
+    <ul class="rows">
+      <li><h3>No account</h3><p>There is no sign-in, because there is nothing to sign in to.</p></li>
+      <li><h3>No server and no analytics</h3><p>Your training stays on your devices and in your own iCloud.</p></li>
+      <li><h3>No AI behind your back</h3><p>An AI sees your training only if you send it, under that AI&rsquo;s own terms.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="faq-h">Questions.</h2>
     <div class="faq">
       <details><summary>Is Gradial an AI running coach?</summary>
-        <p>It makes one out of the AI you already use. Studio gives an LLM such as Claude, ChatGPT
-          or Gemini your plan, your fitness and your last four weeks of runs, and asks it to adapt
-          the plan to how training is going, or to whatever you tell it. Gradial checks the reply,
-          sets the paces with its own engine, and shows every change before it applies. It makes no
-          AI calls itself, so there is no AI subscription to pay for here.</p></details>
-
-      <details><summary>Which AI does Studio work with?</summary>
-        <p>Any that can read a long message and reply with text: Claude, ChatGPT, Gemini and
-          others. On the phone you paste the prompt into its app. On the Mac, use an assistant that
-          can open a folder, and point it at iCloud Drive &rsaquo; Gradial. The folder&rsquo;s README
-          explains the plan language, so the AI needs no setup.</p></details>
-
+        <p>It makes one out of the AI you already use. Gradial gives Claude, ChatGPT or Gemini your plan, your fitness and your recent runs, so it can answer questions and adapt the plan. Gradial checks the reply, sets the paces and shows every change before it applies. There is no AI subscription to pay for here.</p></details>
+      <details><summary>Which AI does it work with?</summary>
+        <p>Any that can read a long message and reply with text, including Claude, ChatGPT and Gemini. On a computer, use an assistant that can open a folder and give it iCloud Drive, Gradial.</p></details>
       <details><summary>What if the AI gets it wrong?</summary>
-        <p>Nothing changes until you apply it. Gradial checks the reply line by line, and if a line
-          can&rsquo;t be read it says which one and why, with a button that copies the errors back for
-          your AI to fix. Past weeks are kept as they were, whatever the reply says, and paces
-          come from Gradial&rsquo;s own engine, not from the AI.</p></details>
-
+        <p>Nothing changes until you apply it. If Gradial can&rsquo;t read a line, it says which one and why, and copies the errors for your AI to fix. Past weeks stay as they were, and paces come from Gradial, not the AI.</p></details>
       <details><summary>What does it cost?</summary>
-        <p>The app is free on every platform, with no subscription. Gradial Pro is one purchase,
-          &pound;7.99 or $7.99, shared with your family, and it unlocks Sync between your devices
-          and Studio beyond the first five changes.</p></details>
-
-      <details><summary>Do I need an account?</summary>
-        <p>No. There&rsquo;s no account and no sign-in screen. Open the app and build a plan.</p></details>
-
+        <p>Plans, watch sessions, scores and your history are free, and so are your first five AI changes. Gradial Pro is one purchase, &pound;7.99 or $7.99, shared with your family. There is no subscription.</p></details>
       <details><summary>Can I use it while pregnant, or after having a baby?</summary>
-        <p>Yes, with the pregnancy and postnatal plans, which follow published guidance and set runs
-          by effort rather than pace. They are not medical advice and can&rsquo;t know your
-          circumstances: check with your midwife, doctor or a pelvic health physiotherapist first.
-          In the app, &ldquo;How this plan is made&rdquo; lists every source with a link.</p></details>
-
+        <p>Yes, with the pregnancy and postnatal plans, which follow published guidance and set runs by effort rather than pace. They are not medical advice and can&rsquo;t know your circumstances: check with your midwife, doctor or a pelvic health physiotherapist first. In the app, &ldquo;How this plan is made&rdquo; lists every source with a link.</p></details>
       <details><summary>Can I plan walks, or run/walk?</summary>
-        <p>Yes. Walks and run/walk intervals work in any plan, built in the app or written with
-          Studio, and go to your Apple Watch with the rest.</p></details>
-
+        <p>Yes, in any plan. They go to your Apple Watch with the rest.</p></details>
       <details><summary>Does it work without an Apple Watch?</summary>
-        <p>Yes, minus the wrist. You get the plan, the sessions and the scoring, using whatever you
-          already record runs with, as long as it writes them to Apple Health.</p></details>
-
+        <p>Yes. You get the plan, the sessions and the scores from any running app or watch that saves its runs to Apple Health.</p></details>
       <details><summary>Where does my data go?</summary>
-        <p>Nowhere of ours. Without Pro, nothing leaves your phone. With Sync, it goes to your own
-          iCloud, where Apple holds it under your Apple Account and we can&rsquo;t read it. The Studio
-          folder lives in your own iCloud Drive too. See the <a href="privacy/">privacy policy</a>.</p></details>
-
+        <p>It stays on your devices and in your own iCloud. An AI sees your training only if you send it, or give it your Gradial folder. See the <a href="privacy/">privacy policy</a>.</p></details>
       <details><summary>How are the paces worked out?</summary>
-        <p>From VDOT, Jack Daniels&rsquo; method for turning a race result into training paces. Your
-          anchor is a race time you entered or the fitness Apple Health has measured, and the paces
-          move as that moves. A plan from Studio names zones, such as threshold or easy, and Gradial
-          fills in the paces the same way.</p></details>
-
+        <p>From VDOT, Jack Daniels&rsquo; method for turning a race result into training paces. Gradial starts from a race time you enter or the fitness Apple Health has measured.</p></details>
       <details><summary>What does it need?</summary>
-        <p>iOS 26 or macOS 26, and an Apple Watch with watchOS 26 for the wrist half. Race
-          predictions need the VO&#8322;max Apple Health writes after a few outdoor runs with heart
-          rate. Gradial is training software, not medical software, and is not available in the
-          European Union at launch.</p></details>
+        <p>An iPhone with iOS 26. Watch sessions need an Apple Watch with watchOS 26. Race predictions need the VO&#8322;max Apple Health writes after a few outdoor runs with heart rate. Gradial is training software, not medical software, and is not available in the European Union.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ============ closing ============ -->
-<section class="closing" aria-labelledby="end-h">
+<section class="field reps" aria-labelledby="end-h">
   <div class="wrap">
-    <h2 id="end-h">Build the plan. Then make it yours.</h2>
-    <p>Free on iPhone, iPad and Mac. Bring your watch, and whichever AI you like.</p>
-    <div class="cta"><a class="btn btn-sun" href="https://apps.apple.com/app/id6799416229">Download on the App Store</a></div>
+    <h2 id="end-h">Go for a run.</h2>
+    <div class="cta"><a class="btn" href="https://apps.apple.com/app/id6799416229">Download on the App Store</a></div>
+    <p class="small">Free on iPhone with iOS 26.</p>
   </div>
 </section>
 
@@ -566,25 +258,17 @@
 
 <footer>
   <div class="wrap">
+    <a href="chatgpt-running-plan/">Using ChatGPT as a running coach</a>
     <a href="privacy/">Privacy</a>
     <a href="support/">Support</a>
-      <a href="chatgpt-running-plan/">ChatGPT running plans</a>
-      <a href="https://enalmar.uk/">More apps by en·al·mar</a>
+    <a href="https://enalmar.uk/">More apps by en&middot;al&middot;mar</a>
     <a href="https://apps.apple.com/app/id6799416229">App Store</a>
     <span class="spacer"></span>
     <span>&copy; 2026 Enrique Alabort</span>
-    <p class="fine">Claude, ChatGPT and Gemini are trademarks of their owners and are named only to
-      say what Studio works with. Gradial is not affiliated with Anthropic, OpenAI or Google. Apple,
-      Apple Watch, iPhone, iPad, Mac and iCloud are trademarks of Apple Inc.</p>
+    <p class="fine">Claude, ChatGPT and Gemini are trademarks of their owners, named only to say what Gradial works with. Gradial is not affiliated with Anthropic, OpenAI or Google. Apple, Apple Watch, iPhone and iCloud are trademarks of Apple Inc.</p>
   </div>
 </footer>
 
-<script>
-  // The bar gets its hairline once the page moves.
-  const bar = document.querySelector('.bar');
-  const mark = () => bar.classList.toggle('scrolled', scrollY > 8);
-  addEventListener('scroll', mark, {passive: true}); mark();
-</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "43f585e0d0dd46908cb800b9d7f2e705"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

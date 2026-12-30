@@ -9,35 +9,31 @@
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0C0E1D">
+<meta name="theme-color" content="#1C1920">
 <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 
-<header class="bar">
+<header class="bar field tempo">
   <div class="wrap">
-    <a class="brand" href="../" aria-label="Gradial home">
-      <img src="../assets/icon-1024.png" alt="" width="32" height="32">
-      <span>GRADIAL</span>
-    </a>
+    <a class="brand" href="../" aria-label="Gradial home"><img src="../assets/icon-1024.png" alt="" width="34" height="34"><span>Gradial</span></a>
     <nav aria-label="Sections">
-      <a href="../#studio">Studio</a>
-      <a href="../#app">The app</a>
-      <a href="../#pro">Pro</a>
+      <a href="../#watch">Watch</a>
+      <a href="../#ai">AI</a>
+      <a href="../#plans">Plans</a>
+      <a href="../#pro">Price</a>
       <a href="../support/">Support</a>
     </nav>
-    <a class="btn btn-ghost btn-sm" href="https://apps.apple.com/app/id6799416229">Get the app</a>
+    <a class="btn btn-sm" href="https://apps.apple.com/app/id6799416229">Get the app</a>
   </div>
 </header>
 
 <main>
-<div class="page-hero">
+<div class="page-hero field tempo">
   <div class="wrap">
-    <p class="kicker">Support</p>
-    <h1>Getting Gradial to do what you want.</h1>
-    <p class="lead">There is no account to recover and no subscription to cancel, so most
-      support questions here are about what the app needs in order to fill itself in.</p>
+    <h1>How can we help?</h1>
+    <p class="lead">Most problems come down to what the app can read. Start with the questions below.</p>
 
     </div>
 </div>
@@ -45,93 +41,46 @@
 <section class="prose">
   <div class="wrap">
     <h2>Get in touch</h2>
-    <p>Email <a href="mailto:support@enalmar.uk">support@enalmar.uk</a>, or open an issue at
-      <a href="https://github.com/enalmar/gradial-site/issues/new">github.com/enalmar/gradial-site/issues</a>.
-      It is the fastest route and it is public, so the next person with the same question
-      finds the answer. Please say which iPhone and which iOS version you are on, and what you
-      expected to happen.</p>
-    <p>If the problem involves your health data, do not paste it into an issue. Describe the
-      shape of the problem instead: nothing about your runs ever needs to leave your devices to
-      get this fixed.</p>
+    <p>Email <a href="mailto:support@enalmar.uk">support@enalmar.uk</a>, or <a href="https://github.com/enalmar/gradial-site/issues/new">open an issue</a>, which is public. Say which iPhone and iOS version you have, and what you expected to happen. Please don&rsquo;t post health data in an issue.</p>
 
     <h2>What the app needs</h2>
     <ul>
-      <li>An iPhone running iOS 26 or later, an iPad on iPadOS 26, or a Mac on macOS 26.
-        There is no build for earlier versions.</li>
-      <li>Apple Health, for reading your finished runs. The plan works without it; the scoring
-        does not.</li>
-      <li>An Apple Watch running watchOS 26 or later, if you want the sessions on your wrist.
-        Everything else works without one.</li>
+      <li>An iPhone with iOS 26 or later.</li>
+      <li>Apple Health, to read your finished runs. Plans work without it, scores don&rsquo;t.</li>
+      <li>An Apple Watch with watchOS 26 or later, if you want sessions on your wrist.</li>
     </ul>
 
     <h2>Common questions</h2>
+    <details class="faq-item"><summary>My runs are not appearing</summary>
+      <p>A run has to be in Apple Health first. Then check Settings, Privacy &amp; Security, Health, Gradial, and turn on Workouts, Workout Routes and Heart Rate.</p></details>
+    <details class="faq-item"><summary>A run is there but it did not tick off a session</summary>
+      <p>Gradial matches a run to a session by date and distance. It won&rsquo;t match a run three days from the planned day, or one shorter than about two thirds of the distance.</p></details>
+    <details class="faq-item"><summary>My sessions are not on my watch</summary>
+      <p>Gradial needs a paired Apple Watch with watchOS 26 or later, and permission to add workouts, which it asks for the first time. After that your watch updates when the plan changes. Sessions appear in the Workout app on the watch.</p></details>
+    <details class="faq-item"><summary>My race prediction says it is provisional</summary>
+      <p>Predictions use the VO&#8322;max in Apple Health, which appears after a few outdoor runs with heart rate on an Apple Watch. Until then Gradial uses the race time you entered.</p></details>
+    <details class="faq-item"><summary>The paces feel wrong</summary>
+      <p>On the Plan tab, the fitness check can reset the plan to your measured fitness. You can also adjust every pace or the weekly distance by a percentage, or schedule a time trial.</p></details>
+    <details class="faq-item"><summary>Where did Studio go?</summary>
+      <p>It is now the AI tab. It does everything Studio did, suggests questions about your training, and works out small changes on your iPhone.</p></details>
+    <details class="faq-item"><summary>Can I move my plan to a new phone?</summary>
+      <p>Yes, with Gradial Pro. Sign in to iCloud on both phones and your plans and runs are copied across. Without Pro, your runs move with Apple Health but the plan does not.</p></details>
+    <details class="faq-item"><summary>I bought Pro and another device doesn&rsquo;t show it</summary>
+      <p>Open You on that device and tap Restore purchase under Sync, signed in to the same Apple Account. A family member&rsquo;s purchase counts too.</p></details>
+    <details class="faq-item"><summary>Is there an iPad or Mac app?</summary>
+      <p>Gradial is made for iPhone. It also runs on iPad. The Mac app stays on the App Store at version 2.0.1 and does not have the features added in 2.1.</p></details>
+    <details class="faq-item"><summary>How do I withdraw Health access?</summary>
+      <p>Settings, Privacy &amp; Security, Health, Gradial. The app keeps working and says which parts have stopped. Deleting the app removes what it keeps on your iPhone.</p></details>
 
-    <details class="faq"><summary>My runs are not appearing</summary>
-      <p>Gradial reads finished runs from Apple Health, so the run has to be in Health first.
-        Check Settings, Privacy &amp; Security, Health, Gradial and confirm that Workouts,
-        Workout Routes and Heart Rate are on. iOS only asks for permission once, so if you
-        declined the first time, this is where you change it.</p></details>
-
-    <details class="faq"><summary>A run is there but it did not tick off a session</summary>
-      <p>A run is matched to the session it most plausibly satisfied, on date and distance.
-        A run three days from the planned day, or less than about two thirds of the distance
-        asked for, will not be matched. You can look at any week to see which sessions were
-        matched and which were not.</p></details>
-
-    <details class="faq"><summary>My race prediction says it is provisional</summary>
-      <p>Predictions are built from Apple Health's VO&#8322;max, which Health only writes after
-        a few outdoor runs with heart rate on an Apple Watch. Until it has one, Gradial
-        predicts from the race time you entered when you built the plan, and says so rather
-        than showing a confident number it cannot support.</p></details>
-
-    <details class="faq"><summary>Sending to my watch does nothing</summary>
-      <p>Scheduling needs a paired Apple Watch on watchOS 26 or later, and the first send asks
-        the watch for permission. If no watch is paired the button says so. Sessions appear in
-        the Workout app on the watch on the day they are scheduled.</p></details>
-
-    <details class="faq"><summary>The paces feel wrong</summary>
-      <p>Two levers. On the Plan tab, the fitness check offers to re-anchor the whole plan to
-        your measured fitness. Inside it, Adjust this plan lets you nudge every pace or the
-        weekly volume by a percentage, or schedule a time trial and anchor to the result.</p></details>
-
-    <details class="faq"><summary>How do I withdraw Health access?</summary>
-      <p>Settings, Privacy &amp; Security, Health, Gradial, and turn off whatever you want to
-        withhold. The app keeps working and says which parts have gone quiet. To remove
-        everything Gradial has stored, delete the app: the plan file goes with it, and your
-        Health data was never copied out in the first place.</p></details>
-
-    <details class="faq"><summary>Can I move my plan to a new phone, or see it on my iPad or Mac?</summary>
-      <p>With Gradial Sync, yes: buy it once, sign in to iCloud on each device, and your plans
-        and runs are copied between them. Runs are recorded on the iPhone and arrive on the
-        others. Without it, nothing leaves the phone: your runs live in Apple Health and
-        travel as Health travels; the plan itself does not, and you would build it again.</p></details>
-
-    <details class="faq"><summary>I bought Sync and my other device says it is not.</summary>
-      <p>Open You, Sync on that device and tap Restore purchase, signed in to the same Apple
-        Account. Family Sharing is on, so a family member's purchase counts too. If the App
-        Store cannot be reached the section says so and offers to try again.</p></details>
-
-    <details class="faq"><summary>My iPad or Mac shows no runs.</summary>
-      <p>Runs arrive from the iPhone, so three things need to be true: Sync is bought, the
-        iPhone has opened Gradial since (it writes the runs down in the background, newest
-        first, and shows its progress under You, Sync), and both devices are signed in to the
-        same iCloud account. Sync now, in the same section, asks iCloud again.</p></details>
-
-    <h2>Known limitations</h2>
+    <h2>Known limits</h2>
     <ul>
-      <li>iPhone, iPad and Mac. Apple Health is on the iPhone only, so an iPad or Mac
-        without an iPhone and Gradial Sync shows a plan but no runs. No Vision Pro version.</li>
-      <li>Not available in the European Union at launch.</li>
-      <li>Watch scheduling cannot be tested without a physical Apple Watch.</li>
-      <li>Running dynamics (cadence, ground contact, vertical oscillation, stride length) only
-        appear where your watch recorded them.</li>
-      <li>Gradial is training software. It does not diagnose anything, and it has no opinion on
-        whether you are well enough to run.</li>
+      <li>Gradial is not available in the European Union.</li>
+      <li>Cadence, ground contact, vertical oscillation and stride length appear only where your watch recorded them.</li>
+      <li>Gradial is training software. It does not diagnose anything, and can&rsquo;t tell whether you are well enough to run.</li>
     </ul>
 
     <h2>Privacy</h2>
-    <p>The full policy is on <a href="../privacy/">its own page</a>, and inside the app under
-      You, Privacy.</p>
+    <p>Read the <a href="../privacy/">full policy</a> here, or in the app under You, Privacy.</p>
   </div>
 </section>
 </main>
@@ -146,12 +95,6 @@
     <span>&copy; 2026 Enrique Alabort</span>
   </div>
 </footer>
-
-<script>
-  const bar = document.querySelector('.bar');
-  const mark = () => bar.classList.toggle('scrolled', scrollY > 8);
-  addEventListener('scroll', mark, {passive: true}); mark();
-</script>
 
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "43f585e0d0dd46908cb800b9d7f2e705"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

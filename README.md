@@ -2,12 +2,12 @@
 
 The marketing website for **Gradial**, a running training plan for iPhone and Apple Watch.
 
-Live at <https://enalmar.github.io/gradial-site/>.
+Live at <https://gradial.enalmar.uk/>.
 
 ## This repository is the website only
 
 The app source is not open. This repo contains three static HTML pages, some images, and
-nothing else: no Swift, no build step, no dependencies, no tracking.
+nothing else: no Swift, no build step, no dependencies.
 
 It exists because the App Store requires a reachable privacy policy URL and a reachable
 support URL, and because a free app with no server should be able to say so somewhere
@@ -16,7 +16,7 @@ people can read it.
 - `index.html`: the product page
 - `privacy/`: the privacy policy, which mirrors the one shown inside the app
 - `support/`: support, the FAQ and the known limitations
-- `assets/`: the app icon, the App Store screenshots, and the Open Graph card
+- `assets/`: the app icon, screens from the app, and the Open Graph card
 
 ## Support
 
