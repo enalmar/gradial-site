@@ -132,21 +132,15 @@ section:not(.field) .rows p,section:not(.field) .intro{color:var(--soft)}
 .watch::before,.watch::after{content:"";position:absolute;left:18%;right:18%;height:64px;background:#322E38}
 .watch::before{top:-56px}.watch::after{bottom:-56px}
 .watch>div{position:relative;z-index:1;border-radius:27%/22.5%;padding:5.5%;background:#4A4552}
-.face{border-radius:23%/19%;background:#000;color:#fff;padding:11% 10% 12%;aspect-ratio:410/502;display:flex;flex-direction:column;justify-content:space-between}
-.face div{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;font-weight:600}
-.face .t{font-size:38px;color:#FFE34D;font-variant-numeric:tabular-nums}
-.face .p{font-size:44px;justify-content:flex-start;gap:6px;font-variant-numeric:tabular-nums}
-.face small{font-size:13px;color:#A5A5AD}
-.face .g{color:#B4F05A}
+.watch img{display:block;width:100%;height:auto;border-radius:23%/19%}
 
 /* the phone with the watch in front of it */
 .pair{position:relative;width:min(440px,100%);margin:0 auto}
 .pair .phone,.hero .pair .phone,.split .pair .phone{width:74%;margin:0}
-.pair .watch{position:absolute;right:0;bottom:17%;width:48%;margin:0;container-type:inline-size}
+.pair .watch{position:absolute;right:0;bottom:17%;width:48%;margin:0}
 .pair .watch>div{box-shadow:0 0 0 7px var(--bg)}
 .pair .watch::before,.pair .watch::after{height:44px;background:#3A3641}
 .pair .watch::before{top:-40px;border-radius:12px 12px 0 0}.pair .watch::after{bottom:-40px;border-radius:0 0 12px 12px}
-.pair .face div{font-size:6.1cqw}.pair .face .t{font-size:14.5cqw}.pair .face .p{font-size:17cqw;gap:3px}.pair .face small{font-size:4.8cqw}
 .hero .pair{margin-bottom:-150px}
 @media(min-width:960px){.hero .pair{margin:48px 0 -230px auto}.hero .pair .watch{bottom:auto;top:40%}}
 
